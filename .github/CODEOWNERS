@@ -1,0 +1,7 @@
+# Request owner review for changes affecting automation and Pages publishing.
+/.github/ @eylulucar
+/CNAME @eylulucar
+/.nojekyll @eylulucar
+/_config.yml @eylulucar
+/Gemfile @eylulucar
+/Gemfile.lock @eylulucar
